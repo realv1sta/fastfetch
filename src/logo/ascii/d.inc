@@ -201,6 +201,32 @@ static const FFlogo D[] = {
         .colorTitle = FF_COLOR_FG_LIGHT_GREEN,
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_DARAS
+    // Daras
+    {
+        .names = { "Daras" },
+        .lines = FASTFETCH_DATATEXT_LOGO_DARAS,
+        .colors = {
+            FF_COLOR_FG_CYAN,
+            FF_COLOR_FG_BLUE,
+        },
+        .colorKeys = FF_COLOR_FG_BLUE,
+        .colorTitle = FF_COLOR_FG_DEFAULT,
+    },
+    #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_DARAS_SMALL
+    // DarasSmall
+    {
+        .names = { "Daras_small" },
+        .type = FF_LOGO_LINE_TYPE_SMALL_BIT,
+        .lines = FASTFETCH_DATATEXT_LOGO_DARAS_SMALL,
+        .colors = {
+            FF_COLOR_FG_BLUE,
+        },
+        .colorKeys = FF_COLOR_FG_BLUE,
+        .colorTitle = FF_COLOR_FG_DEFAULT,
+    },
+    #endif
     // LAST
     {},
 };
