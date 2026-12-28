@@ -97,6 +97,18 @@ static const FFlogo V[] = {
         },
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_VISNUX_SMALL
+    // VisnuxSmall
+    {
+        .names = { "visnux_small" },
+        .type = FF_LOGO_LINE_TYPE_SMALL_BIT,
+        .lines = FASTFETCH_DATATEXT_LOGO_VISNUX_SMALL,
+        .colors = {
+            FF_COLOR_FG_GREEN,
+            FF_COLOR_FG_YELLOW,
+        },
+    },
+    #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_VNUX
     // Vnux
     {
